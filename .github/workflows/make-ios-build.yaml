@@ -21,7 +21,7 @@ env:
   PROJPATH: "visitz/Visitz"
   GLOBAL_JSON_PATH: "global.json"
   XCODE_VERSION: "27.0"
-  MAUI_WORKLOAD_VERSION: "10.0.401.1"
+  MAUI_WORKLOAD_VERSION: "10.0.401"
 
 jobs:
 
@@ -111,9 +111,9 @@ jobs:
       - name: Install .NET MAUI ${{ env.MAUI_WORKLOAD_VERSION }} workloads
         run: |
           dotnet --version
-          dotnet workload install maui maui-ios --version ${{ env.MAUI_WORKLOAD_VERSION }}
           dotnet workload --version
           dotnet workload --info
+          dotnet workload install maui maui-ios --version ${{ env.MAUI_WORKLOAD_VERSION }}        
 
       - name: .NET release build for iOS (${{ inputs.environment }})
         run: |
