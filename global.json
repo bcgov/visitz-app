@@ -3,7 +3,7 @@
     "version": "10.0.401",
     "allowPrerelease": false,
     "rollForward": "disable",
-    "workloadVersion":"10.0.401.1"
+    "workloadVersion":"10.0.401.1" // workload version may not necessarily exactly match the SDK version, please see: https://github.com/dotnet/macios/releases
   },
   "test": {
     "runner": "Microsoft.Testing.Platform"
