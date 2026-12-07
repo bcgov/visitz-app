@@ -20,8 +20,7 @@ env:
   BUILD_NUM: ${{ inputs.build_number }}
   PROJPATH: "visitz/Visitz"
   GLOBAL_JSON_PATH: "global.json"
-  XCODE_VERSION: "27.0"
-  MAUI_WORKLOAD_VERSION: "10.0.401.1"
+  XCODE_VERSION: "27.0"  
 
 jobs:
 
