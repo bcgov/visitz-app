@@ -18,6 +18,8 @@ The production branch requires all tests succeed before allowing a PR merge.
 
 "Auto builds" workflow runs automatically every pull request `synchronize` event.
 
+The corelation of sdk , workload and xcode are as per - [Workload versioning](https://github.com/dotnet/macios/releases#release-dotnet-10.0.1xx-xcode27.0-10722 )
+
 You can also run "Auto builds" workflow manually. Choose branch to build from:
 
 - **production** branch for production and demo builds
