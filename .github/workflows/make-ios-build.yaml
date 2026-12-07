@@ -20,7 +20,7 @@ env:
   BUILD_NUM: ${{ inputs.build_number }}
   PROJPATH: "visitz/Visitz"
   GLOBAL_JSON_PATH: "global.json"
-  XCODE_VERSION: "27.0"
+  XCODE_VERSION: "27.0"  
 
 jobs:
 
@@ -107,10 +107,12 @@ jobs:
         with:
           global-json-file: ${{ env.GLOBAL_JSON_PATH }}
 
-      - name: Install .NET MAUI ${{ env.MAUI_WORKLOAD_VERSION }} workloads
+      - name: Install .NET MAUI workloads
         run: |
           dotnet --version
-          dotnet workload install maui maui-ios
+          dotnet workload --version
+          dotnet workload --info
+          dotnet workload install maui maui-ios        
 
       - name: .NET release build for iOS (${{ inputs.environment }})
         run: |
